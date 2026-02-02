@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "name": "God Object",
+    "problem": "Один класс выполняет слишком много функций и имеет слишком много зависимостей",
+    "solution": "Разделить ответственность на несколько классов по принципу единой ответственности",
+    "severity": 4,
+    "isCommon": true,
+    "createdAt": "2024-01-10T09:15:00.000Z",
+    "symptoms": ["Класс с 1000+ строк кода", "Частые конфликты при слиянии", "Сложность тестирования"],
+    "alternatives": ["Single Responsibility Principle", "Facade pattern", "Service layers"]
+  },
+  {
+    "id": "2",
+    "name": "Spaghetti Code",
+    "problem": "Неструктурированный код с множеством переходов и запутанной логикой",
+    "solution": "Рефакторинг с использованием паттернов и четкой структуры",
+    "severity": 3,
+    "isCommon": true,
+    "createdAt": "2024-01-12T13:45:00.000Z",
+    "symptoms": ["Goto statements", "Нет четкой структуры", "Сложность понимания потока выполнения"],
+    "alternatives": ["Structured programming", "Design patterns", "Clean Code practices"]
+  },
+  {
+    "id": "3",
+    "name": "Premature Optimization",
+    "problem": "Оптимизация кода до того, как определены реальные узкие места",
+    "solution": "Сначала написать чистый, работающий код, затем оптимизировать по мере необходимости",
+    "severity": 3,
+    "isCommon": true,
+    "createdAt": "2024-01-14T16:30:00.000Z",
+    "symptoms": ["Сложный непонятный код", "Оптимизация без профилирования", "Потеря читаемости"],
+    "alternatives": ["Profile-driven optimization", "Clean Code first", "YAGNI principle"]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "name": "Singleton",
+    "category": "Creational",
+    "complexity": 2,
+    "isPopular": true,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "languages": ["Java", "C#", "JavaScript", "Python"],
+    "examples": ["Database connection", "Configuration manager", "Logger"]
+  },
+  {
+    "id": "2",
+    "name": "Factory Method",
+    "category": "Creational",
+    "complexity": 3,
+    "isPopular": true,
+    "createdAt": "2024-01-16T11:45:00.000Z",
+    "languages": ["Java", "C++", "Python", "TypeScript"],
+    "examples": ["UI controls creation", "Document converters", "Game character creation"]
+  },
+  {
+    "id": "3",
+    "name": "Observer",
+    "category": "Behavioral",
+    "complexity": 3,
+    "isPopular": true,
+    "createdAt": "2024-01-17T14:20:00.000Z",
+    "languages": ["JavaScript", "Java", "C#", "Swift"],
+    "examples": ["Event handling", "Pub/Sub systems", "MVC architecture"]
+  }
+]
